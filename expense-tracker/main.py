@@ -18,10 +18,10 @@ expenses = [
         "date": "2026-04-02"
     },
     {
-    "description": "Groceries",
-    "amount": 85,
-    "category": "Food",
-    "date": "2026-03-20"
+        "description": "Groceries",
+        "amount": 85,
+        "category": "Food",
+        "date": "2026-03-20"
     },
     {
         "description": "Internet bundle",

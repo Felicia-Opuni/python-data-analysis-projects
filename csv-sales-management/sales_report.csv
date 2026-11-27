@@ -1,0 +1,16 @@
+Product,Revenue
+Phone,7500
+Tablet,1800
+Mouse,1360
+Revenue By Region
+Region,Revenue
+Kumasi,7500
+Tamale,1800
+Accra,1360
+General Sales Summary
+Metric,Value
+Total revenue,10660
+Number of transaction,5
+Average revenue,2132.0
+Highest transaction,7500
+Lowest transaction,0
